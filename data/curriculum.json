@@ -1,9 +1,9 @@
 {
   "version": "1.0",
   "total_problems": 151,
-  "current_day": 34,
-  "current_streak": 2,
-  "last_solved_date": "2026-11-01",
+  "current_day": 35,
+  "current_streak": 1,
+  "last_solved_date": "2026-12-18",
   "history": [
     {
       "day": 1,
@@ -276,6 +276,14 @@
       "difficulty": "Medium",
       "topic": "Binary Search",
       "folder": "solutions/Day-034_find-minimum-in-rotated-sorted-array"
+    },
+    {
+      "day": 35,
+      "date": "2026-12-18",
+      "title": "Search in Rotated Sorted Array",
+      "difficulty": "Medium",
+      "topic": "Binary Search",
+      "folder": "solutions/Day-035_search-in-rotated-sorted-array"
     }
   ],
   "roadmap": [
@@ -659,7 +667,10 @@
       "difficulty": "Medium",
       "topic": "Binary Search",
       "leetcode_id": 33,
-      "slug": "search-in-rotated-sorted-array"
+      "slug": "search-in-rotated-sorted-array",
+      "completed": true,
+      "date_solved": "2026-12-18",
+      "folder": "solutions/Day-035_search-in-rotated-sorted-array"
     },
     {
       "id": 36,
